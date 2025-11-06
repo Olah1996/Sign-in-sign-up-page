@@ -1,0 +1,93 @@
+body{
+    font-family: 'Roboto', Arial, sans-serif;
+    background: linear-gradient(135deg, #abb794, #4a4f80);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.container{
+    background: #c3aebc;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0, 0.2);
+    padding: 40px 35px;
+    width: 350px;
+    text-align: center;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+.container h2{
+    color: #283e51;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+}
+.input{
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+label{
+    display: contents;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+input{
+    width: 80%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 0.95rem;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+input:focus{
+    border-color: #283e51;
+    box-shadow: 0 0 6px rgba(40,62,81, 0.4);
+
+}
+
+button{
+    width: 40%;
+    padding: 12px;
+    background: linear-gradient(135deg, #283e51 , #485563);
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+
+}
+
+button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(72,85,99, 0.4);
+
+}
+
+p{
+    margin-top: 20px;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+a{
+    color: #283e51;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
